@@ -1,0 +1,11 @@
+fastapi
+uvicorn
+sqlmodel
+psycopg2-binary
+pgvector
+langgraph
+langchain-google-genai
+httpx
+trafilatura
+pydantic-settings
+python-dotenv
